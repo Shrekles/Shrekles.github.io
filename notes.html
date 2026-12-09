@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Berkeley Course Notes | Rex Ouyang</title>
-  <meta name="description" content="Free scribed lecture notes for UC Berkeley EE 226A and EE 226B — Random Processes in Systems (117 pages) and Applications of Stochastic Process Theory (81 pages) — plus in-progress notes for Math 202A, Topology and Analysis." />
+  <meta name="description" content="Free scribed lecture notes for UC Berkeley Math 202A, EE 226A and EE 226B — Topology and Analysis (133 pages), Random Processes in Systems (117 pages) and Applications of Stochastic Process Theory (81 pages)." />
   <link rel="canonical" href="https://shrekles.github.io/notes.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Rex Ouyang" />
   <meta property="og:title" content="Berkeley Course Notes — EE 226A, EE 226B, Math 202A" />
-  <meta property="og:description" content="Free scribed lecture notes for UC Berkeley EE 226A / EECS 226A, Random Processes in Systems, and EE 226B, Applications of Stochastic Process Theory." />
+  <meta property="og:description" content="Free scribed lecture notes for UC Berkeley Math 202A, Topology and Analysis; EE 226A / EECS 226A, Random Processes in Systems; and EE 226B, Applications of Stochastic Process Theory." />
   <meta property="og:url" content="https://shrekles.github.io/notes.html" />
   <meta name="twitter:card" content="summary" />
   <script type="application/ld+json">
@@ -47,13 +47,19 @@
       },
       {
         "@type": "LearningResource",
-        "name": "Math 202A \u2014 Topology and Analysis: Lecture Notes (in progress)",
+        "name": "Math 202A \u2014 Topology and Analysis: Scribed Lecture Notes",
         "learningResourceType": "Lecture notes",
         "educationalLevel": "Graduate",
         "inLanguage": "en",
         "url": "https://shrekles.github.io/notes.html",
         "author": { "@type": "Person", "name": "Rex Ouyang" },
-        "about": ["Topology", "Real analysis", "Metric spaces", "Compactness", "Measure theory"],
+        "about": ["Measure theory", "Lebesgue integration", "Real analysis",
+                  "Point-set topology", "Metric spaces", "Compactness"],
+        "encoding": {
+          "@type": "MediaObject",
+          "contentUrl": "https://shrekles.github.io/assets/notes/math202a-scribed-notes.pdf",
+          "encodingFormat": "application/pdf"
+        },
         "isPartOf": {
           "@type": "Course",
           "name": "Math 202A: Introduction to Topology and Analysis",
@@ -61,6 +67,11 @@
           "provider": {
             "@type": "CollegeOrUniversity",
             "name": "University of California, Berkeley"
+          },
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "in-person",
+            "instructor": { "@type": "Person", "name": "Adam Black" }
           }
         }
       },
@@ -139,7 +150,7 @@
            Two views share this one markup — compact (default) and icon. The icon
            view is switched on by the .view-grid class on .term-notes; each row's
            data-viz picks which generative thumbnail main.js draws into its canvas
-           ("clt" or "ito"). A row with no data-viz just gets an empty panel. -->
+           ("clt", "ito" or "nbhd"). A row with no data-viz just gets an empty panel. -->
       <div class="notes-toolbar reveal">
         <!-- always visible; clicking it from compact view switches to icon view first -->
         <button class="resample-btn" type="button"
@@ -170,18 +181,17 @@
       </div>
 
       <div class="term-notes reveal">
-        <a class="note-row" href="https://www.overleaf.com/read/gnpdwrhmjssp#e12c57"
-           target="_blank" rel="noopener noreferrer" data-viz="nbhd">
+        <a class="note-row" href="assets/notes/math202a-scribed-notes.pdf" data-viz="nbhd">
           <canvas class="note-thumb" aria-hidden="true"></canvas>
           <span class="note-code">MATH 202A</span>
           <span class="note-body">
             <h2 class="note-title">Topology and Analysis</h2>
-            <span class="note-desc">Notes from the Fall 2026 offering at UC Berkeley, written
-              as the course runs and still in progress — metric and topological spaces,
-              compactness and completeness, and the start of measure theory. Read-only
-              Overleaf link, updated as I go.</span>
+            <span class="note-desc">Complete scribed lecture notes from Adam Black's
+              Fall 2026 offering at UC Berkeley. 133 pages across 38 lectures, from
+              metric spaces and Lebesgue measure through Radon–Nikodym and Fubini–Tonelli,
+              then point-set topology up to Stone–Weierstrass.</span>
           </span>
-          <span class="note-meta">In progress · Overleaf ↗</span>
+          <span class="note-meta">Fall 2026 · PDF ↗</span>
         </a>
         <a class="note-row" href="assets/notes/ee226b-scribed-notes.pdf" data-viz="ito">
           <canvas class="note-thumb" aria-hidden="true"></canvas>
